@@ -1,0 +1,433 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>硝子箱 - おすすめ作品紹介</title>
+
+<style>
+
+/* 全体 */
+body {
+    background-color: #eeeeee;
+    color: #222222;
+    font-family: "ＭＳ Ｐゴシック", "MS PGothic", sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* メインコンテンツ */
+#container {
+    width: 700px;
+    max-width: calc(100% - 40px);
+    margin: 40px auto;
+    background-color: transparent;
+    padding: 25px 0;
+    border: none;
+    box-sizing: border-box;
+}
+
+/* タイトル */
+h1 {
+    font-size: 24px;
+    font-weight: normal;
+    text-align: center;
+    margin: 10px 0 0;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 11px;
+    color: #777777;
+    margin-bottom: 30px;
+}
+
+/* 区切り線 */
+hr {
+    border: none;
+    border-top: 1px solid #cccccc;
+    margin: 20px 0;
+}
+
+/* 見出し */
+h2 {
+    font-size: 14px;
+    font-weight: normal;
+    border-bottom: 1px dotted #999999;
+    padding-bottom: 3px;
+    margin-top: 30px;
+}
+
+/* リンク */
+a {
+    color: #335588;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #665577;
+}
+
+a:hover {
+    color: #cc6666;
+}
+
+/* サイト紹介 */
+.intro {
+    text-align: center;
+    margin: 30px 0;
+}
+
+/* メニュー */
+.menu {
+    text-align: center;
+    line-height: 2.5;
+    margin: 25px 0;
+}
+
+.menu a {
+    margin: 0 8px;
+}
+
+/* 本の紹介 */
+.book {
+    display: flex;
+    gap: 22px;
+    padding: 25px 10px;
+    border-bottom: 1px dotted #bbbbbb;
+}
+
+/* 表紙画像 */
+.book-cover {
+    width: 125px;
+    min-width: 125px;
+    height: 175px;
+    border: 1px solid #cccccc;
+    background-color: #e5e5e5;
+    object-fit: cover;
+}
+
+/* 本の情報 */
+.book-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.book-number {
+    font-size: 11px;
+    color: #888888;
+}
+
+.book-title {
+    font-size: 17px;
+    font-weight: normal;
+    margin: 2px 0;
+}
+
+.author {
+    font-size: 11px;
+    color: #777777;
+    margin-bottom: 12px;
+}
+
+.book-description {
+    margin: 8px 0;
+}
+
+/* おすすめポイント */
+.recommend {
+    font-size: 12px;
+    color: #555555;
+    border-left: 2px solid #cccccc;
+    padding-left: 10px;
+    margin-top: 12px;
+}
+
+/* ジャンル */
+.category {
+    font-size: 11px;
+    color: #777777;
+    margin-top: 8px;
+}
+
+/* ページ上部へ */
+.back {
+    text-align: right;
+    font-size: 11px;
+    margin-top: 15px;
+}
+
+/* 更新履歴 */
+.update {
+    font-size: 12px;
+}
+
+/* フッター */
+.footer {
+    text-align: center;
+    font-size: 11px;
+    color: #888888;
+    margin-top: 40px;
+}
+
+/* スマートフォン対応 */
+@media (max-width: 550px) {
+
+    #container {
+        width: auto;
+        max-width: none;
+        margin: 15px 18px;
+        padding: 15px 0;
+    }
+
+    .book {
+        gap: 13px;
+        padding: 20px 0;
+    }
+
+    .book-cover {
+        width: 95px;
+        min-width: 95px;
+        height: 140px;
+    }
+
+    .book-title {
+        font-size: 15px;
+    }
+
+    .intro {
+        padding: 0 5px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="container">
+
+<!-- サイトタイトル -->
+<header>
+
+    <h1>硝子箱</h1>
+
+    <div class="subtitle">
+        BOOKS & STORIES / 個人的おすすめ作品紹介
+    </div>
+
+</header>
+
+<hr>
+
+<!-- サイト紹介 -->
+<div class="intro">
+
+    <p>
+        ここは、読んでよかった本や、<br>
+        誰かにおすすめしたくなった作品を<br>
+        ゆっくり紹介していく小さな本棚です。
+    </p>
+
+    <p>
+        全部が全部私の感性なので、あしからず。
+    </p>
+
+</div>
+
+<!-- ページ内メニュー -->
+<div class="menu">
+
+    <a href="#books">本の紹介</a> |
+    <a href="#about">このサイトについて</a> |
+    <a href="#update">更新履歴</a>
+
+</div>
+
+<hr>
+
+<!-- 作品一覧 -->
+<h2 id="books">■ おすすめ作品一覧</h2>
+
+<p>現在の掲載作品：3冊</p>
+
+
+<!-- 作品 001 -->
+<div class="book">
+
+    <img
+        class="book-cover"
+        src="https://placehold.co/250x350/e5dfd3/555555?text=BOOK+01"
+        alt="夜のピクニックの表紙">
+
+    <div class="book-info">
+
+        <div class="book-number">NO. 001</div>
+
+        <div class="book-title">
+            夜のピクニック
+        </div>
+
+        <div class="author">
+            著者：恩田陸
+        </div>
+
+        <div class="book-description">
+            高校生活最後の大きな行事である「歩行祭」。
+            夜を徹して歩き続ける中で、登場人物たちの
+            思いや関係が少しずつ変化していく物語。
+        </div>
+
+        <div class="recommend">
+            おすすめポイント：何気ない会話や、
+            青春ならではの空気感がとても魅力的。
+        </div>
+
+        <div class="category">
+            ジャンル：青春・小説
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- 作品 002 -->
+<div class="book">
+
+    <img
+        class="book-cover"
+        src="https://placehold.co/250x350/dedede/555555?text=BOOK+02"
+        alt="かがみの孤城の表紙">
+
+    <div class="book-info">
+
+        <div class="book-number">NO. 002</div>
+
+        <div class="book-title">
+            かがみの孤城
+        </div>
+
+        <div class="author">
+            著者：辻村深月
+        </div>
+
+        <div class="book-description">
+            ある日、部屋の鏡が光り始めた。
+            その先にあったのは、不思議な城。
+            そこに集められた7人の子どもたちの物語。
+        </div>
+
+        <div class="recommend">
+            おすすめポイント：物語の謎が少しずつ
+            明らかになっていく展開が印象的。
+        </div>
+
+        <div class="category">
+            ジャンル：ファンタジー・ミステリー
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- 作品 003 -->
+<div class="book">
+
+    <img
+        class="book-cover"
+        src="https://placehold.co/250x350/e3e0e8/555555?text=BOOK+03"
+        alt="そして、バトンは渡されたの表紙">
+
+    <div class="book-info">
+
+        <div class="book-number">NO. 003</div>
+
+        <div class="book-title">
+            そして、バトンは渡された
+        </div>
+
+        <div class="author">
+            著者：瀬尾まいこ
+        </div>
+
+        <div class="book-description">
+            家族のかたちが何度も変わる中で、
+            さまざまな人に見守られながら成長していく
+            主人公の姿を描いた物語。
+        </div>
+
+        <div class="recommend">
+            おすすめポイント：家族や人とのつながりについて
+            あたたかく考えさせられる作品。
+        </div>
+
+        <div class="category">
+            ジャンル：小説・ヒューマンドラマ
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ここから下に新しい作品を追加できます -->
+
+
+<p class="back">
+    <a href="#">▲ ページの先頭へ</a>
+</p>
+
+<hr>
+
+
+<!-- サイトについて -->
+<h2 id="about">■ このサイトについて</h2>
+
+<p>
+    「栞の余白」は、個人的に気になった作品や、
+    読んでよかった本を記録していくためのページです。
+</p>
+
+<p>
+    有名な作品から、まだあまり知られていない作品まで。
+    ジャンルにこだわらず、少しずつ本棚を増やしていきます。
+</p>
+
+
+<hr>
+
+
+<!-- 更新履歴 -->
+<h2 id="update">■ 更新履歴</h2>
+
+<div class="update">
+
+    2026.12.20　サイト開設<br>
+    2026.12.26　おすすめ作品を3冊追加
+
+</div>
+
+
+<!-- フッター -->
+<div class="footer">
+
+    <hr>
+
+    <p>硝子箱</p>
+
+    <p>BOOKS / STORIES / MY FAVORITES</p>
+
+    <p>© 2026 硝子箱</p>
+
+</div>
+
+</div>
+
+</body>
+</html>
